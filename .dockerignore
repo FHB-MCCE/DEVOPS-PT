@@ -1,0 +1,10 @@
+node_modules
+coverage
+.git
+.github
+*.md
+tests
+.eslintrc*
+eslint.config.*
+jest.config.*
+.DS_Store
