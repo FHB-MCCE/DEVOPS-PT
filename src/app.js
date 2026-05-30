@@ -1,6 +1,13 @@
 const express = require('express')
 const app = express()
 
+// API Endpoints:
+// GET  /              - Health check / welcome page
+// GET  /api/notes     - Retrieve all notes
+// GET  /api/notes/:id - Retrieve a specific note by ID
+// POST /api/notes     - Create a new note (requires 'content' in body)
+// DELETE /api/notes/:id - Delete a note by ID
+
 let notes = [
   {
     id: 1,
